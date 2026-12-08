@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Кав'ярня «Аромат» | Ільницький Дмитро</title>
+
+  <!-- Font Awesome для іконок соцмереж -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+
+  <!-- CSS: 3 файли -->
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="sections.css" />
+  <link rel="stylesheet" href="carousel.css" />
+</head>
+<body>
+
+  <!-- ==================== HEADER ==================== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#hero" class="logo">
+        <i class="fa-solid fa-mug-hot"></i>
+        <span>Кав'ярня «Аромат»</span>
+      </a>
+
+      <!-- Меню. Активний пункт підсвічується CSS-ом через :target -->
+      <nav class="main-menu">
+        <ul>
+          <li><a href="#hero" class="menu-link">Головна</a></li>
+          <li><a href="#about" class="menu-link">Про нас</a></li>
+          <li><a href="#gallery" class="menu-link">Галерея</a></li>
+          <li><a href="#menu" class="menu-link">Меню</a></li>
+          <li><a href="#reviews" class="menu-link">Відгуки</a></li>
+          <li><a href="#contact" class="menu-link">Контакти</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ==================== CAROUSEL (чистий CSS) ==================== -->
+  <section id="hero" class="hero">
+    <div class="css-carousel">
+
+      <!-- Радіо-перемикачі (без JS) -->
+      <input type="radio" name="hero-slide" id="slide-1" class="carousel-input" checked />
+      <input type="radio" name="hero-slide" id="slide-2" class="carousel-input" />
+      <input type="radio" name="hero-slide" id="slide-3" class="carousel-input" />
+
+      <div class="carousel-slides">
+
+        <!-- Слайд 1 -->
+        <div class="carousel-slide slide-1">
+          <img src="https://picsum.photos/seed/coffee-hero-1/1600/900"
+               alt="Чашка свіжої кави на дерев'яному столі" />
+          <div class="slide-caption">
+            <div class="slide-caption-inner">
+              <h1>Свіжообсмажена кава щодня</h1>
+              <p>Ми обсмажуємо зерна щоранку, щоб ваша кава була максимально ароматною.</p>
+              <a href="#menu" class="button">Переглянути меню</a>
+            </div>
+          </div>
+          <label for="slide-3" class="carousel-arrow carousel-prev" aria-label="Попередній слайд">‹</label>
+          <label for="slide-2" class="carousel-arrow carousel-next" aria-label="Наступний слайд">›</label>
+        </div>
+
+        <!-- Слайд 2 -->
+        <div class="carousel-slide slide-2">
+          <img src="https://picsum.photos/seed/coffee-hero-2/1600/900"
+               alt="Затишна зала кав'ярні з дерев'яними столиками" />
+          <div class="slide-caption">
+            <div class="slide-caption-inner">
+              <h2>Затишок у центрі міста</h2>
+              <p>М'яке світло, приємна музика та безкоштовний Wi-Fi — ідеальне місце для роботи й зустрічей.</p>
+              <a href="#about" class="button">Про нашу кав'ярню</a>
+            </div>
+          </div>
+          <label for="slide-1" class="carousel-arrow carousel-prev" aria-label="Попередній слайд">‹</label>
+          <label for="slide-3" class="carousel-arrow carousel-next" aria-label="Наступний слайд">›</label>
+        </div>
+
+        <!-- Слайд 3 -->
+        <div class="carousel-slide slide-3">
+          <img src="https://picsum.photos/seed/coffee-hero-3/1600/900"
+               alt="Свіжі круасани та десерти на вітрині" />
+          <div class="slide-caption">
+            <div class="slide-caption-inner">
+              <h2>Десерти власного виробництва</h2>
+              <p>Круасани, чізкейки та брауні випікаємо щодня на власній кухні.</p>
+              <a href="#contact" class="button">Забронювати столик</a>
+            </div>
+          </div>
+          <label for="slide-2" class="carousel-arrow carousel-prev" aria-label="Попередній слайд">‹</label>
+          <label for="slide-1" class="carousel-arrow carousel-next" aria-label="Наступний слайд">›</label>
+        </div>
+
+      </div>
+
+      <!-- Індикатори -->
+      <div class="carousel-indicators">
+        <label for="slide-1" class="indicator" aria-label="Слайд 1"></label>
+        <label for="slide-2" class="indicator" aria-label="Слайд 2"></label>
+        <label for="slide-3" class="indicator" aria-label="Слайд 3"></label>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==================== ПРО НАС ==================== -->
+  <section id="about" class="section about">
+    <div class="container">
+      <h2 class="section-title">Про нас</h2>
+      <p class="section-subtitle">
+        Ми — маленька сімейна кав'ярня, яка з 2015 року закохує містян у справжню каву.
+      </p>
+
+      <div class="about-grid">
+        <div class="about-text">
+          <p>
+            «Аромат» починався з однієї кавомашини та великої любові до кави. Сьогодні
+            ми працюємо з зернами з Ефіопії, Колумбії та Бразилії, обсмажуючи їх
+            невеликими партіями просто у нас за барною стійкою.
+          </p>
+          <p>
+            Наші баристи — не просто продавці кави, а справжні ентузіасти, які завжди
+            підкажуть, який напій підійде саме вам. А кондитери щодня випікають
+            круасани, брауні та чізкейки за домашніми рецептами.
+          </p>
+
+          <ul class="about-list">
+            <li><i class="fa-solid fa-seedling"></i> Власне обсмаження зерен</li>
+            <li><i class="fa-solid fa-mug-saucer"></i> Напої на будь-який смак</li>
+            <li><i class="fa-solid fa-cake-candles"></i> Свіжа випічка щодня</li>
+            <li><i class="fa-solid fa-wifi"></i> Безкоштовний Wi-Fi</li>
+          </ul>
+
+          <a href="#contact" class="button">Завітати до нас</a>
+        </div>
+
+        <div class="about-photo">
+          <img src="https://picsum.photos/seed/coffee-about/800/1000"
+               alt="Бариста готує каву за барною стійкою кав'ярні" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== ГАЛЕРЕЯ ==================== -->
+  <section id="gallery" class="section gallery">
+    <div class="container">
+      <h2 class="section-title">Галерея</h2>
+      <p class="section-subtitle">
+        Кілька кадрів із нашого щоденного життя: кава, люди та атмосфера.
+      </p>
+
+      <div class="gallery-grid">
+        <figure class="gallery-item">
+          <img src="https://picsum.photos/seed/coffee-g1/800/600" alt="Латте-арт на поверхні капучино" loading="lazy" />
+          <figcaption>Латте-арт від наших барист</figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <img src="https://picsum.photos/seed/coffee-g2/800/600" alt="Зерна кави, обсмажені у ростері" loading="lazy" />
+          <figcaption>Свіже обсмажені зерна</figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <img src="https://picsum.photos/seed/coffee-g3/800/600" alt="Затишний столик біля вікна у кав'ярні" loading="lazy" />
+          <figcaption>Затишні місця біля вікон</figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <img src="https://picsum.photos/seed/coffee-g4/800/600" alt="Свіжоспечений круасан на тарілці" loading="lazy" />
+          <figcaption>Випічка з ранку</figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <img src="https://picsum.photos/seed/coffee-g5/800/600" alt="Еспресо-машина крупним планом" loading="lazy" />
+          <figcaption>Наша вірна еспресо-машина</figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <img src="https://picsum.photos/seed/coffee-g6/800/600" alt="Гості кав'ярні за розмовою" loading="lazy" />
+          <figcaption>Гості та друзі кав'ярні</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== КАРТКИ МЕНЮ ==================== -->
+  <section id="menu" class="section cards">
+    <div class="container">
+      <h2 class="section-title">Наше меню</h2>
+      <p class="section-subtitle">
+        Улюблені напої та десерти наших гостей — оберіть свій варіант.
+      </p>
+
+      <div class="cards-grid">
+        <article class="coffee-card">
+          <img src="https://picsum.photos/seed/coffee-card-1/600/450" alt="Маленька чашка еспресо на блюдці" loading="lazy" />
+          <div class="coffee-card-body">
+            <h3>Еспресо</h3>
+            <p>Насичений і концентрований смак для тих, хто цінує каву без компромісів.</p>
+            <span class="coffee-price">45 ₴</span>
+            <a href="#contact" class="button button-small">Замовити</a>
+          </div>
+        </article>
+
+        <article class="coffee-card">
+          <img src="https://picsum.photos/seed/coffee-card-2/600/450" alt="Капучино з пишною молочною піною" loading="lazy" />
+          <div class="coffee-card-body">
+            <h3>Капучино</h3>
+            <p>Ніжна молочна піна та збалансований смак — класика на кожен день.</p>
+            <span class="coffee-price">65 ₴</span>
+            <a href="#contact" class="button button-small">Замовити</a>
+          </div>
+        </article>
+
+        <article class="coffee-card">
+          <img src="https://picsum.photos/seed/coffee-card-3/600/450" alt="Велике лате у склянці" loading="lazy" />
+          <div class="coffee-card-body">
+            <h3>Лате</h3>
+            <p>М'який молочний смак із легкою кавовою гірчинкою — ідеально зранку.</p>
+            <span class="coffee-price">70 ₴</span>
+            <a href="#contact" class="button button-small">Замовити</a>
+          </div>
+        </article>
+
+        <article class="coffee-card">
+          <img src="https://picsum.photos/seed/coffee-card-4/600/450" alt="Круасан з мигдалевими пелюстками" loading="lazy" />
+          <div class="coffee-card-body">
+            <h3>Круасан з мигдалем</h3>
+            <p>Хрустка скоринка, ніжне тісто та мигдалева начинка власного виробництва.</p>
+            <span class="coffee-price">80 ₴</span>
+            <a href="#contact" class="button button-small">Замовити</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== ВІДГУКИ ==================== -->
+  <section id="reviews" class="section reviews">
+    <div class="container">
+      <h2 class="section-title">Відгуки гостей</h2>
+      <p class="section-subtitle">
+        Нам приємно, коли гості повертаються. Ось що вони розповідають.
+      </p>
+
+      <div class="reviews-grid">
+        <article class="review-card">
+          <div class="review-stars">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+          </div>
+          <p class="review-text">«Найкращий флет-вайт у місті! Баристи запам'ятовують моє замовлення з першого разу — це дуже приємно.»</p>
+          <div class="review-author">
+            <span class="review-avatar">О</span>
+            <span>Олена Ковальчук</span>
+          </div>
+        </article>
+
+        <article class="review-card">
+          <div class="review-stars">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+          </div>
+          <p class="review-text">«Часто працюю тут з ноутбуком: тихо, смачна кава і є розетки біля кожного столика. Ідеальне місце для фрилансера.»</p>
+          <div class="review-author">
+            <span class="review-avatar">А</span>
+            <span>Андрій Мельник</span>
+          </div>
+        </article>
+
+        <article class="review-card">
+          <div class="review-stars">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+          </div>
+          <p class="review-text">«Круасани тут просто неймовірні! А ще дуже привітний персонал, який завжди усміхається.»</p>
+          <div class="review-author">
+            <span class="review-avatar">М</span>
+            <span>Марія Савчук</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== ФОРМА ==================== -->
+  <section id="contact" class="section contact">
+    <div class="container">
+      <h2 class="section-title">Зв'яжіться з нами</h2>
+      <p class="section-subtitle">
+        Забронюйте столик, замовте торт на свято або просто напишіть нам кілька слів.
+      </p>
+
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h3>Як нас знайти</h3>
+          <ul class="contact-list">
+            <li><i class="fa-solid fa-location-dot"></i> м. Львів, вул. Кавова, 12</li>
+            <li><i class="fa-solid fa-phone"></i> +380 67 123 45 67</li>
+            <li><i class="fa-solid fa-envelope"></i> hello@aromat-cafe.ua</li>
+            <li><i class="fa-solid fa-clock"></i> Пн–Нд: 08:00 – 21:00</li>
+          </ul>
+          <p class="contact-note">Ми відповідаємо на повідомлення протягом однієї робочої години.</p>
+        </div>
+
+        <form class="contact-form" action="#" method="post">
+          <div class="form-group">
+            <label for="userName">Ваше ім'я</label>
+            <input type="text" id="userName" name="userName" class="form-input"
+                   placeholder="Наприклад, Ільницький Дмитро" required />
+          </div>
+
+          <div class="form-group">
+            <label for="userEmail">Електронна пошта</label>
+            <input type="email" id="userEmail" name="userEmail" class="form-input"
+                   placeholder="you@example.com" required />
+          </div>
+
+          <div class="form-group">
+            <label for="userMessage">Повідомлення</label>
+            <textarea id="userMessage" name="userMessage" class="form-input form-textarea"
+                      placeholder="Напишіть, чим ми можемо вам допомогти…" required></textarea>
+          </div>
+
+          <button type="submit" class="button">Надіслати повідомлення</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-about">
+          <h3 class="footer-title">Кав'ярня «Аромат»</h3>
+          <p>Смачна кава, свіжа випічка та затишна атмосфера в центрі Львова. Приходьте — ми завжди раді гостям.</p>
+          <ul class="social-list">
+            <li><a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a></li>
+            <li><a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a></li>
+            <li><a href="https://t.me" target="_blank" rel="noopener" aria-label="Telegram"><i class="fa-brands fa-telegram"></i></a></li>
+            <li><a href="https://youtube.com" target="_blank" rel="noopener" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a></li>
+          </ul>
+        </div>
+
+        <div class="footer-nav">
+          <h3 class="footer-title">Навігація</h3>
+          <ul class="footer-menu">
+            <li><a href="#hero">Головна</a></li>
+            <li><a href="#about">Про нас</a></li>
+            <li><a href="#gallery">Галерея</a></li>
+            <li><a href="#menu">Меню</a></li>
+            <li><a href="#reviews">Відгуки</a></li>
+            <li><a href="#contact">Контакти</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-reviews">
+          <h3 class="footer-title">Відгуки клієнтів</h3>
+          <p class="footer-review">«Неймовірний аромат свіжої кави ще з порога.»<span>— Ірина</span></p>
+          <p class="footer-review">«Затишне місце, де хочеться залишитися на цілий день.»<span>— Тарас</span></p>
+          <p class="footer-review">«Найсмачніший круасан у місті, повертаюся щотижня.»<span>— Софія</span></p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 Кав'ярня «Аромат». Автор сайту: <strong>Ільницький Дмитро</strong>. Усі права захищені.</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
